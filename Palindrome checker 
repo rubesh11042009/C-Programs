@@ -1,0 +1,32 @@
+#include <stdio.h> 
+
+int main ()
+{
+  // variable declaration 
+  int n, rev = 0, temp;
+
+  //read input 
+  printf ("Enter a number for palindrome or     not: ");
+  scanf("%d",&n);
+
+  temp = n;
+  
+  //condition check 
+  while (n > 0)
+  {
+    rev = rev * 10 + temp % 10;
+    temp /= 10;
+  }
+
+  if(n == rev)
+  { 
+    //display palindrome 
+    printf ("\n %d is Palindrome",n);
+  )
+  else 
+  {
+    printf ("\n %d is not Palindrome",n);
+  )
+
+  return 0;
+}
